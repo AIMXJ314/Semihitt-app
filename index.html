@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SemiHITT | Quick Driver Workouts</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="app-title">
+        <p class="eyebrow">Truck break fitness</p>
+        <h1 id="app-title">Semi<span>HITT</span></h1>
+        <p class="hero-copy">
+          Pick a short workout, start the timer, and keep your streak moving while you are parked safely.
+        </p>
+      </section>
+
+      <section class="streak-card" aria-labelledby="streak-title">
+        <div>
+          <p class="section-label" id="streak-title">Progress streak</p>
+          <p class="streak-number"><span id="streak-count">0</span> days</p>
+        </div>
+        <button class="secondary-button" id="reset-streak" type="button">Reset</button>
+      </section>
+
+      <section aria-labelledby="workouts-title">
+        <div class="section-heading">
+          <p class="section-label">Choose your break</p>
+          <h2 id="workouts-title">Quick workouts</h2>
+        </div>
+        <div class="workout-grid" id="workout-grid"></div>
+      </section>
+
+      <section class="timer-card" aria-labelledby="timer-title">
+        <p class="section-label">Workout timer</p>
+        <h2 id="timer-title">Ready when you are</h2>
+        <p class="selected-workout" id="selected-workout">Select a workout above.</p>
+        <div class="timer-display" id="timer-display" aria-live="polite">00:00</div>
+        <div class="timer-actions">
+          <button class="primary-button" id="start-pause" type="button" disabled>Start</button>
+          <button class="secondary-button" id="restart" type="button" disabled>Restart</button>
+          <button class="secondary-button" id="complete" type="button" disabled>Mark done</button>
+        </div>
+      </section>
+
+      <section class="instructions-card" aria-labelledby="instructions-title">
+        <p class="section-label">Exercise instructions</p>
+        <h2 id="instructions-title">Driver-safe moves</h2>
+        <ol id="exercise-list">
+          <li>Choose a workout to see simple exercise instructions.</li>
+        </ol>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
